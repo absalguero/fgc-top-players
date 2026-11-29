@@ -54687,7 +54687,7 @@
         "Tier": "B"
       }
     ],
-    "isArchived": false
+    "isArchived": true
   },
   "the-noodle-fest-2025": {
     "name": "The Noodle Fest 2025",
@@ -55007,7 +55007,7 @@
         "Tier": "B"
       }
     ],
-    "isArchived": false
+    "isArchived": true
   },
   "thaiger-uppercut-tgu-2025": {
     "name": "Thaiger Uppercut (TGU) 2025",
@@ -55657,7 +55657,7 @@
         "Tier": "B"
       }
     ],
-    "isArchived": false
+    "isArchived": true
   },
   "red-line-fight-7-samurai-no-seiiki": {
     "name": "RED LINE FIGHT 7: Samurai no Seiiki",
@@ -99994,6 +99994,656 @@
         "Date": "2026-11-20",
         "Finish": "49",
         "Entrants": "134",
+        "Tier": "B"
+      }
+    ],
+    "isArchived": false
+  },
+  "mindset-2026": {
+    "name": "MINDSET 2026",
+    "date": "2026-11-28",
+    "slug": "mindset-2026",
+    "Tier": "B",
+    "Entrants": "73",
+    "results": [
+      {
+        "Player": "Kilzyou",
+        "Player ID": "dcd53ca7",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "1",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Mister Crimson",
+        "Player ID": "60eb8f41",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "2",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Alphen",
+        "Player ID": "f281b9df",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "3",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Beslem",
+        "Player ID": "372f3443",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "4",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Kayne",
+        "Player ID": "cd4f2827",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "5",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Soualiho",
+        "Player ID": "d80e5e58",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "5",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sizzla971",
+        "Player ID": "4e2cabe1",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "7",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Dims",
+        "Player ID": "20ac3561",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "7",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "TessTary",
+        "Player ID": "8af98400",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "9",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "JuniorLeo",
+        "Player ID": "dce6f793",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "9",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "will2pac",
+        "Player ID": "18579714",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "9",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Luffy",
+        "Player ID": "d0d6e324",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "9",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Wassim",
+        "Player ID": "9effc2c8",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "13",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Kanou",
+        "Player ID": "2e9387d7",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "13",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Zodd2108",
+        "Player ID": "d535cf7c",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "13",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Tchang",
+        "Player ID": "6527aad9",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "13",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "A free khan",
+        "Player ID": "679edc55",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Lanikeu",
+        "Player ID": "5e9bc79b",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Kam",
+        "Player ID": "43e6d8e6",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sorceleur",
+        "Player ID": "278f87e3",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Jeremyray",
+        "Player ID": "42b1d853",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Akuroi",
+        "Player ID": "37bc0bc1",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Nerylda",
+        "Player ID": "909ade26",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Dawwed",
+        "Player ID": "15e2acdf",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "17",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Noka",
+        "Player ID": "198b478f",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "YNK_Neo",
+        "Player ID": "99c2ab6a",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Ullie",
+        "Player ID": "da7aa7ac",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Davsnot",
+        "Player ID": "ebc86b23",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Logolepit",
+        "Player ID": "e8d897ce",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Aerinh",
+        "Player ID": "65abda33",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Willox",
+        "Player ID": "6f0de2fc",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Hyorvenn",
+        "Player ID": "6feca5e3",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "25",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sonny",
+        "Player ID": "381e72d0",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Cantarelle",
+        "Player ID": "d9ebb0de",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sata",
+        "Player ID": "271ace9e",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Bluefly",
+        "Player ID": "31bbdbd4",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Natsu62",
+        "Player ID": "3fe8b991",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Rex",
+        "Player ID": "5c93d8a8",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "PoMM3",
+        "Player ID": "9d0b4059",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Deaven",
+        "Player ID": "dd69cdb2",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "IdiYasuFGC",
+        "Player ID": "65b8d412",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Enten_MK",
+        "Player ID": "24f9e4fd",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "nohidea",
+        "Player ID": "0e6ac9d5",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Olibé",
+        "Player ID": "d7c1a69e",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Arknight92",
+        "Player ID": "b0176029",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Wongatron",
+        "Player ID": "946798f0",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "TalesOf_Kuro",
+        "Player ID": "e89d2bc2",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Shi-K_mada",
+        "Player ID": "451776ee",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "33",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Cozak",
+        "Player ID": "13b76483",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "kouffar",
+        "Player ID": "c6f4f9ee",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "JOESTAR",
+        "Player ID": "672c9f6f",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "BabsNamek",
+        "Player ID": "cb8fc4bc",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Redo",
+        "Player ID": "99e4157d",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "M A L D O",
+        "Player ID": "3b542a56",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Bassline/City_Pop",
+        "Player ID": "604ce117",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "shazox",
+        "Player ID": "c3f99534",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "palu",
+        "Player ID": "facc7e74",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "yogaPatate",
+        "Player ID": "5168df11",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Bolognaise",
+        "Player ID": "efbd7c74",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Passy",
+        "Player ID": "6ca729a9",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Lunch",
+        "Player ID": "da6bfed8",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "Galleran",
+        "Player ID": "97866267",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "CUTIECAKE",
+        "Player ID": "6e4b204f",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
+        "Tier": "B"
+      },
+      {
+        "Player": "SB7",
+        "Player ID": "480ef3d8",
+        "Event": "MINDSET 2026",
+        "Event ID": "mindset-2026",
+        "Date": "2026-11-29",
+        "Finish": "49",
+        "Entrants": "73",
         "Tier": "B"
       }
     ],
