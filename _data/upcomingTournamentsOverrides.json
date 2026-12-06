@@ -1,27 +1,4 @@
 {
-  "drowning-pools-2026": {
-    "name": "Drowning Pools 2026",
-    "slug": "drowning-pools-2026",
-    "startAt": 1796464800,
-    "endAt": 1796508000,
-    "startDate": "2026-12-05",
-    "endDate": "2026-12-05",
-    "dates": "Dec 5, 2026",
-    "location": "Metropolitan Cathedral, Brownlow Hill, Liverpool L3 5TQ, UK",
-    "venueName": "Britannia Adelphi Hotel",
-    "url": "https://www.start.gg/tournament/drowning-pools-2026",
-    "tier": "B",
-    "prizes": "TBA",
-    "game": "Street Fighter 6",
-    "streamLink": "",
-    "scheduleLink": "",
-    "description": "<strong>Drowning Pools 2026</strong> brings the Merseyside FGC community together for a day of fighting game competition in Liverpool, with Street Fighter 6 featured alongside a wider multi-game lineup.</p><p>Registration and the latest information are available on the official <strong>Start.gg</strong> event page.",
-    "notablePlayers": [
-      "MysticSmash"
-    ],
-    "isArchived": false,
-    "excludeFromSite": false
-  },
     "double-perfect-2026": {
     "name": "Double Perfect 2026",
     "slug": "double-perfect-2026",

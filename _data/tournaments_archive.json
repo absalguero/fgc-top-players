@@ -27688,7 +27688,7 @@
       },
       {
         "Player": "BiGT",
-        "Player ID": "14c3ad17",
+        "Player ID": "3e59fe8f",
         "Event": "The MIXUP 2025 - Round 7",
         "Event ID": "the-mixup-2025-round-7",
         "Date": "2025-07-05",
@@ -34238,7 +34238,7 @@
       },
       {
         "Player": "Willo",
-        "Player ID": "c8f67bd1",
+        "Player ID": "883286de",
         "Event": "VSFighting XIII",
         "Event ID": "vsfighting-xiii",
         "Date": "2025-08-15",
@@ -38538,7 +38538,7 @@
       },
       {
         "Player": "Willo",
-        "Player ID": "c8f67bd1",
+        "Player ID": "883286de",
         "Event": "OzHadou Nationals 19",
         "Event ID": "ozhadou-nationals-19",
         "Date": "2025-09-05",
@@ -56207,7 +56207,7 @@
         "Tier": "B"
       }
     ],
-    "isArchived": false
+    "isArchived": true
   },
   "posada-gamer-2025": {
     "name": "Posada Gamer 2025",
@@ -100644,6 +100644,656 @@
         "Date": "2026-11-29",
         "Finish": "49",
         "Entrants": "73",
+        "Tier": "B"
+      }
+    ],
+    "isArchived": false
+  },
+  "drowning-pools-2026": {
+    "name": "Drowning Pools 2026",
+    "date": "2026-12-04",
+    "slug": "drowning-pools-2026",
+    "Tier": "B",
+    "Entrants": "104",
+    "results": [
+      {
+        "Player": "MysticSmash",
+        "Player ID": "7fde9c94",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "1",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "LinkNova",
+        "Player ID": "ea574546",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "2",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Pingutaro",
+        "Player ID": "b73db632",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "3",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "StickBrokeVega",
+        "Player ID": "ff41c738",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "4",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Bald 'n Brash",
+        "Player ID": "2116a946",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "5",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Showl",
+        "Player ID": "df4752e3",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "5",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "KS__BOSS",
+        "Player ID": "3415465d",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "7",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "rapiD",
+        "Player ID": "1ee0d8b0",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "7",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "phenakis",
+        "Player ID": "4bdd67d9",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "9",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Pdaaaawg",
+        "Player ID": "c6d65c68",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "9",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Lukey",
+        "Player ID": "9cb268a2",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "9",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Elling",
+        "Player ID": "146f639f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "9",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Suleymon",
+        "Player ID": "0a57659d",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "13",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "_cam_",
+        "Player ID": "054c5401",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "13",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Zuccro",
+        "Player ID": "af09b5f7",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "13",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "releasebogus",
+        "Player ID": "51570908",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "13",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sn9",
+        "Player ID": "df7fa961",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Jag4 Binks",
+        "Player ID": "23c3017a",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "ANDREJ",
+        "Player ID": "77bf091f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Cam_the_cipher",
+        "Player ID": "87d29a8f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Hersi",
+        "Player ID": "14f12fa7",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Funkyy",
+        "Player ID": "cbf92baa",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "ShoryuTime",
+        "Player ID": "3bc2f67f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "SuperReversal",
+        "Player ID": "e1a00c71",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "17",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "cahn",
+        "Player ID": "8a33a326",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Tayo",
+        "Player ID": "d9b5301c",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Willo",
+        "Player ID": "883286de",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "dawn",
+        "Player ID": "fd3b7717",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "irrelevant",
+        "Player ID": "3f2bf095",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "GooseberryJones",
+        "Player ID": "eae3fe9e",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Blabbo",
+        "Player ID": "6c991c3c",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Mirrah",
+        "Player ID": "fcdf0d3f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "25",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Simperheve",
+        "Player ID": "99d0df98",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Goose",
+        "Player ID": "c434edaa",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "ChainZ",
+        "Player ID": "4fa9e3ab",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Stanbear",
+        "Player ID": "1b2f728f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Chariot",
+        "Player ID": "83e0df33",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "bigt",
+        "Player ID": "3e59fe8f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Nargrull",
+        "Player ID": "9a5a1393",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Gondola",
+        "Player ID": "a7625dcb",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Xeno",
+        "Player ID": "2bd32431",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Vals",
+        "Player ID": "b065e515",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "saiontea",
+        "Player ID": "9edd16e4",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "eteptseisaE",
+        "Player ID": "f31696ed",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "H4rrysp94",
+        "Player ID": "cfc9b18e",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Baaltzelmoth",
+        "Player ID": "408e37ac",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Pizza time",
+        "Player ID": "66db5ba7",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Roozu",
+        "Player ID": "152833da",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "33",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Snelson",
+        "Player ID": "448b5eee",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Bootx",
+        "Player ID": "ca729ff9",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "GeoDuck",
+        "Player ID": "1e3ad3bd",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Applemon198",
+        "Player ID": "173195b2",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Hayley Diamond",
+        "Player ID": "0b6bc75a",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Hydro",
+        "Player ID": "fb0f8e50",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Imzon",
+        "Player ID": "5e291636",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "JoshW10",
+        "Player ID": "58698ca4",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Astrocrab",
+        "Player ID": "e1a76063",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sammy (GB)",
+        "Player ID": "464e042a",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Shion",
+        "Player ID": "e77a8dc3",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "ZXMX",
+        "Player ID": "bbc6705f",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Con-air",
+        "Player ID": "64908134",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Benners",
+        "Player ID": "a1476fb3",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Kaoabi",
+        "Player ID": "b9dd1c9c",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
+        "Tier": "B"
+      },
+      {
+        "Player": "Fake Vic",
+        "Player ID": "2e03ab7b",
+        "Event": "Drowning Pools 2026",
+        "Event ID": "drowning-pools-2026",
+        "Date": "2026-12-05",
+        "Finish": "49",
+        "Entrants": "104",
         "Tier": "B"
       }
     ],
