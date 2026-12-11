@@ -1,4 +1,13 @@
 {
+  "ko-fight-night-at-nodwin-gaming-arena": {
+    "name": "KO Fight Night at NODWIN Gaming Arena",
+    "date": "Dec 11-13, 2026",
+    "url": "https://www.start.gg/tournament/ko-fight-night-at-nodwin-gaming-arena",
+    "tier": "B",
+    "notablePlayers": [
+      "Prince (IN)"
+    ]
+  },
   "york-street-battles-124": {
     "name": "York Street Battles #124",
     "date": "Dec 12, 2026",
@@ -17,6 +26,33 @@
       "NY Mando"
     ]
   },
+  "iron-grid-xlix": {
+    "name": "Iron Grid XLIX",
+    "date": "Dec 12, 2026",
+    "url": "https://www.start.gg/tournament/iron-grid-xlix",
+    "tier": "B",
+    "notablePlayers": [
+      "KINGMAN"
+    ]
+  },
+  "colchester-collision-the-training-grounds-2": {
+    "name": "Colchester Collision: The Training Grounds #2",
+    "date": "Dec 13, 2026",
+    "url": "https://www.start.gg/tournament/colchester-collision-the-training-grounds-2",
+    "tier": "B",
+    "notablePlayers": [
+      "Matt Hazard"
+    ]
+  },
+  "fightch-12": {
+    "name": "Fightchê #12",
+    "date": "Dec 13, 2026",
+    "url": "https://www.start.gg/tournament/fightch-12",
+    "tier": "B",
+    "notablePlayers": [
+      "Brayan_Job"
+    ]
+  },
   "hi-tech-sf6-01": {
     "name": "Hi-tech SF6 #01",
     "date": "Dec 19-20, 2026",
@@ -26,15 +62,39 @@
       "Shigematsu",
       "タンタンメン",
       "kingsvega",
-      "Noble",
       "zabutonn",
+      "matsu56",
       "watyawacha",
       "Ryusei",
       "Pipokun",
       "Betty",
       "2BASSA",
-      "Lemochin",
-      "すりーぷ"
+      "Lemochin"
+    ]
+  },
+  "perfect-parry-sanctuary-164-2xko": {
+    "name": "Perfect Parry Sanctuary 164 + 2XKO",
+    "date": "Jan 11, 2027",
+    "url": "https://www.start.gg/tournament/perfect-parry-sanctuary-164-2xko",
+    "tier": "B",
+    "notablePlayers": [
+      "Dandy"
+    ]
+  },
+  "galaxian-explosion-espot-bi-monthly-40": {
+    "name": "Galaxian Explosion Espot Bi-Monthly #40",
+    "date": "Jan 23, 2027",
+    "url": "https://www.start.gg/tournament/galaxian-explosion-espot-bi-monthly-40",
+    "tier": "B",
+    "notablePlayers": [
+      "Kilzyou",
+      "JuniorLeo",
+      "Dims",
+      "M A L D O",
+      "HeyyPepito",
+      "Kayne",
+      "TessTary",
+      "Senor Power"
     ]
   },
   "sts-street-scientific-tourney-11": {
@@ -44,6 +104,61 @@
     "tier": "B",
     "notablePlayers": [
       "Flappy"
+    ]
+  },
+  "cascade-cup-2": {
+    "name": "Cascade Cup 2",
+    "date": "Mar 13, 2027",
+    "url": "https://www.start.gg/tournament/cascade-cup-2",
+    "tier": "B",
+    "notablePlayers": [
+      "Aynim"
+    ]
+  },
+  "voltagecup-2027": {
+    "name": "VOLTAGECUP 2027",
+    "date": "Mar 20-21, 2027",
+    "url": "https://www.start.gg/tournament/voltagecup-2027",
+    "tier": "B",
+    "notablePlayers": [
+      "Shigematsu",
+      "タンタンメン",
+      "kincho",
+      "takepi",
+      "rangasamy",
+      "Akira",
+      "Ryusei",
+      "Pipokun"
+    ]
+  },
+  "evo-japan-2027": {
+    "name": "EVO Japan 2027",
+    "date": "Apr 29-May 1, 2027",
+    "url": "https://www.start.gg/tournament/evo-japan-2027",
+    "tier": "S+",
+    "notablePlayers": [
+      "Tokido",
+      "Shigematsu",
+      "Tachikawa",
+      "cosa",
+      "タンタンメン",
+      "Oil King",
+      "kincho",
+      "Zhen",
+      "takepi",
+      "GO1",
+      "Stealth",
+      "broski",
+      "Daigo Umehara",
+      "matsu56",
+      "Akira",
+      "小路KOG",
+      "Ryusei",
+      "Pipokun",
+      "Nemo",
+      "2BASSA",
+      "Flappy",
+      "ShadyImpostor"
     ]
   }
 }
