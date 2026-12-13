@@ -3398,7 +3398,7 @@
       },
       {
         "Player": "D4C",
-        "Player ID": "2359054f",
+        "Player ID": "b0cc7ef3",
         "Event": "R.I.S.C. (Rumble In SoCal) 2024",
         "Event ID": "r-i-s-c-rumble-in-socal",
         "Date": "2024-11-23",
@@ -9198,7 +9198,7 @@
       },
       {
         "Player": "Chino",
-        "Player ID": "f68ccda5",
+        "Player ID": "c38d57c0",
         "Event": "BIG BANG 6",
         "Event ID": "big-bang-6",
         "Date": "2025-02-01",
@@ -13638,7 +13638,7 @@
       },
       {
         "Player": "Chino",
-        "Player ID": "f68ccda5",
+        "Player ID": "c38d57c0",
         "Event": "Texas Showdown 2025",
         "Event ID": "texas-showdown-2025",
         "Date": "2025-03-28",
@@ -30728,7 +30728,7 @@
       },
       {
         "Player": "Chino",
-        "Player ID": "f68ccda5",
+        "Player ID": "c38d57c0",
         "Event": "S Factor 12",
         "Event ID": "s-factor-12-1",
         "Date": "2025-07-26",
@@ -56377,7 +56377,7 @@
         "Tier": "B"
       }
     ],
-    "isArchived": false
+    "isArchived": true
   },
   "fightclub-championship-vi-nansha-world-warrior-china-regional-finals-2025": {
     "name": "FightClub Championship VI Nansha World Warrior China Regional Finals 2025",
@@ -56467,7 +56467,7 @@
         "Tier": "B"
       }
     ],
-    "isArchived": false
+    "isArchived": true
   },
   "concomics-2025-ingenia-gamerdome": {
     "name": "Concomics 2025 - INGENIA Gamerdome",
@@ -56837,7 +56837,7 @@
         "Tier": "B"
       }
     ],
-    "isArchived": false
+    "isArchived": true
   },
   "posada-reset-2025": {
     "name": "Posada Reset 2025",
@@ -65498,7 +65498,7 @@
       },
       {
         "Player": "Chino",
-        "Player ID": "9234beb0",
+        "Player ID": "c38d57c0",
         "Event": "LVL UP EXPO 2026",
         "Event ID": "lvl-up-expo-2026-1",
         "Date": "2026-04-24",
@@ -99717,7 +99717,7 @@
         "Tier": "B"
       },
       {
-        "Player": "(SJC) Kevin_Evo",
+        "Player": "Kevin_Evo",
         "Player ID": "5f9196bb",
         "Event": "Battle Coliseum 2026",
         "Event ID": "battle-coliseum-2026",
@@ -101294,6 +101294,426 @@
         "Date": "2026-12-05",
         "Finish": "49",
         "Entrants": "104",
+        "Tier": "B"
+      }
+    ],
+    "isArchived": false
+  },
+  "posada-gamer-2026": {
+    "name": "Posada Gamer 2026",
+    "date": "2026-12-11",
+    "slug": "posada-gamer-2026",
+    "Tier": "B",
+    "Entrants": "24",
+    "results": [
+      {
+        "Player": "Uriel Velorio",
+        "Player ID": "55790db9",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "1",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "DiegoMaquinito",
+        "Player ID": "a5597c9c",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "2",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "MrDino023",
+        "Player ID": "7b0d3b8a",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "3",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Milo Scorpius",
+        "Player ID": "7309efb6",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "4",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "FuerzaDON",
+        "Player ID": "1e917a9f",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "5",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "AxL-",
+        "Player ID": "43824b1a",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "5",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "LAB",
+        "Player ID": "65a4f9c0",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "7",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Mauhvenom",
+        "Player ID": "22e10f38",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "7",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Gio(n.n)/",
+        "Player ID": "23fe9fe5",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Whisky",
+        "Player ID": "3c817ca4",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Iñaqui",
+        "Player ID": "44d5f87f",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Aioria",
+        "Player ID": "24c79133",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Abrsgam249",
+        "Player ID": "a03fdf9c",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "El Tio Gamyi",
+        "Player ID": "5139cc0a",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Aldrich",
+        "Player ID": "1e082ee5",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "RTG",
+        "Player ID": "1b09784d",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "memoriaFGC",
+        "Player ID": "b279b92e",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "KIM_APB",
+        "Player ID": "d08b20e5",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Ponga_la_Crazy",
+        "Player ID": "bc3be16d",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Vicaron",
+        "Player ID": "6763dcf4",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Chiraxar",
+        "Player ID": "c31cc1f4",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Liadz",
+        "Player ID": "d3f3f3e1",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Megu!",
+        "Player ID": "8497de72",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      },
+      {
+        "Player": "Kury",
+        "Player ID": "62f02d48",
+        "Event": "Posada Gamer 2026",
+        "Event ID": "posada-gamer-2026",
+        "Date": "2026-12-12",
+        "Finish": "17",
+        "Entrants": "24",
+        "Tier": "B"
+      }
+    ],
+    "isArchived": false
+  },
+  "double-perfect-2026": {
+    "name": "Double Perfect 2026",
+    "date": "2026-12-11",
+    "slug": "double-perfect-2026",
+    "Tier": "B",
+    "Entrants": "16",
+    "results": [
+      {
+        "Player": "naklyaFGC",
+        "Player ID": "79aedc30",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "1",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sledge",
+        "Player ID": "c276aed2",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "2",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "D4C",
+        "Player ID": "b0cc7ef3",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "3",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "Mew",
+        "Player ID": "54fb61a0",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "4",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "StarrInTheCosmos",
+        "Player ID": "99e902c0",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "5",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "GobluSakapatate",
+        "Player ID": "2fe68576",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "5",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "Pollo",
+        "Player ID": "89498c2e",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "7",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "Melancholy",
+        "Player ID": "4f3337bc",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "7",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "Aerogant",
+        "Player ID": "0f3a1cea",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "TheOGGriper",
+        "Player ID": "f4891dc8",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "NopeAlope",
+        "Player ID": "43b82c64",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "Judas Iscariot",
+        "Player ID": "a26fdf81",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "9",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "EGHCO",
+        "Player ID": "ee9946fa",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "HybridStep",
+        "Player ID": "e079444c",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "Sr. Hao",
+        "Player ID": "8b7aeb53",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "16",
+        "Tier": "B"
+      },
+      {
+        "Player": "MtzDragon04",
+        "Player ID": "bf1b58cb",
+        "Event": "Double Perfect 2026",
+        "Event ID": "double-perfect-2026",
+        "Date": "2026-12-12",
+        "Finish": "13",
+        "Entrants": "16",
         "Tier": "B"
       }
     ],

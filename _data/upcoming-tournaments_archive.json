@@ -1,4 +1,54 @@
 {
+    "double-perfect-2026": {
+    "name": "Double Perfect 2026",
+    "slug": "double-perfect-2026",
+    "startAt": 1797033600,
+    "endAt": 1797119999,
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "dates": "Dec 12, 2026",
+    "location": "2413 Jacaman Rd Ste 3, Laredo, TX 78041, USA",
+    "venueName": "Level Up Elite Gaming Lounge",
+    "url": "https://www.start.gg/tournament/double-perfect-2026/details",
+    "tier": "B",
+    "prizes": "$1,000 Pot Bonus",
+    "game": "Street Fighter 6",
+    "streamLink": "",
+    "scheduleLink": "",
+    "description": "<p><strong>Double Perfect 2026</strong> marks a dedicated push by the Laredo FGC to revive South Texas's competitive <strong>Street Fighter 6</strong> scene. Rooted in a local legacy dating back to the Street Fighter IV era, this standalone tournament brings regional contenders together for a focused one-day bracket.</p><p>Competitive integrity anchors the entire event. Every match runs on standardized, high-performance PC setups, while skill-based seeding separates players from the same city early on to preserve regional rivalries for the deeper rounds. With a pot bonus distributed across the Top 8, every bracket run carries direct financial stakes.</p>",
+    "notablePlayers": [
+        "Mr-MadGear",
+        "Sledge",
+        "EGHCO"
+    ],
+    "isArchived": true,
+    "excludeFromSite": false
+},
+    "posada-gamer-2026": {
+    "name": "Posada Gamer 2026",
+    "slug": "posada-gamer-2026",
+    "startAt": 1797033600,
+    "endAt": 1797206399,
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
+    "dates": "Dec 12-13, 2026",
+    "location": "Av. Mariano Otero 3000, Cd del Sol, 45088 Zapopan, Jal., México",
+    "venueName": "La Perla, Centro de Vida",
+    "url": "https://www.start.gg/tournament/posada-gamer-2026/details",
+    "tier": "B",
+    "prizes": "TBD",
+    "game": "Street Fighter 6",
+    "streamLink": "",
+    "scheduleLink": "",
+    "description": "<p><strong>Posada Gamer 2026</strong> closes out Jalisco's competitive calendar as a premier year-end showcase organized by Jalisco Esports. Returning to Zapopan after its 2025 edition drew 185 attendees, the event serves as the culmination of the region's year-round Road to Posada Gamer weekly series. Built on a strong foundation as a <strong>Super Smash Bros. Ultimate</strong> superregional, the tournament pairs that platform-fighter draw with a featured <strong>Street Fighter 6</strong> main bracket.</p><p>Both headlining titles bring together top Mexican talent looking to close the year with a regional crown. For <strong>Street Fighter 6</strong> competitors, the main bracket delivers a high-stakes proving ground where Jalisco's sharpest locals clash with traveling contenders. <strong>Super Smash Bros. Ultimate</strong> shares top billing across the weekend with dedicated Singles and Doubles brackets.</p><h3>Pre-Event Action and Crew Battles</h3><p>Competition ramps up ahead of the main tournament with two dedicated pre-event days featuring <strong>Super Smash Bros. Ultimate</strong> singles, a pre-event Top 8, and crew battles. That early action sets the tone at the venue before the main <strong>Street Fighter 6</strong> and Smash brackets get underway.</p>",
+    "notablePlayers": [
+        "Uriel Velorio",
+        "AxL-",
+        "Vicaron"
+    ],
+    "isArchived": true,
+    "excludeFromSite": false
+},
   "drowning-pools-2026": {
     "name": "Drowning Pools 2026",
     "slug": "drowning-pools-2026",
